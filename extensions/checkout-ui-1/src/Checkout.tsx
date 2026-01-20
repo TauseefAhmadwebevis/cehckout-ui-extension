@@ -113,7 +113,7 @@ function Extension() {
         cartLine => cartLine.merchandise.id === variantID
       )
       if (cartLineID) {
-        applyCartLineChange({
+        applyCartLineChange({ 
           type: 'removeCartLine',
           id: `${cartLineID.id}`,
           quantity: 1,
